@@ -1,6 +1,6 @@
 #Schinkenbrot
 
-<center>
+<div style="text-align:center">
 ![Ein Brot mit Schinken](https://github.com/Hansenberg-InfoLK/Schinkenbrot/blob/master/images/Sandwich_smaller.png)
 </center>
 
