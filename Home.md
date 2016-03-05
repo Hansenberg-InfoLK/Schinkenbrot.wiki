@@ -1,3 +1,5 @@
+#Schinkenbrot ![Ein Schinkenbrot](https://github.com/Hansenberg-InfoLK/Schinkenbrot/tree/master/images/Sandwich_big.png "Schinkenbrot")
+
 **Schinkenbrot** ist ein Projekt des **Info-LKs** der _Internatsschule Schloss Hansenberg_ und soll mit Hilfe von aktivem, praxisorientierten Unterricht mit dem Schwerpunkt Software Development die Unterrichtsinhalte unterstützen und vorgeben. Außerdem ist nicht die Geschwindigkeit der Entwicklung Hauptaugenmerk, sondern der Lerneffekt und der tiefe Einblick in das Software Development.
 
 Das Projekt soll für die Platform **Android** _(AOSP and Deployer ROMs)_ entwickelt werden, wobei hauptsächlich **Android 5+** _(Lollipop)_ anvisiert wird, wobei auch die Möglichkeit der Verwendung unter **Android 4.4** _(KitKat)_ und **Android 6** _(Marshmallow)_ optimiert werden soll, wobei dies von niedrigerer Priorität ist. Als Programmierumgebung wird **Android Studio** zusammen mit dem _Android-SDK_ verwendet. Außerdem wird für die Realisierung einer _Datenbank_ eine **MySQL-Datenbank** genommen.
