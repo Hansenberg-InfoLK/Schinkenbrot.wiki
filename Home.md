@@ -2,7 +2,7 @@
 
 <div style="text-align:center">
 ![Ein Brot mit Schinken](https://github.com/Hansenberg-InfoLK/Schinkenbrot/blob/master/images/Sandwich_smaller.png)
-</center>
+</div>
 
 **Schinkenbrot** ist ein Projekt des **Info-LKs** der _Internatsschule Schloss Hansenberg_ und soll mit Hilfe von aktivem, praxisorientierten Unterricht mit dem Schwerpunkt Software Development die Unterrichtsinhalte unterstützen und vorgeben. Außerdem ist nicht die Geschwindigkeit der Entwicklung Hauptaugenmerk, sondern der Lerneffekt und der tiefe Einblick in das Software Development.
 
