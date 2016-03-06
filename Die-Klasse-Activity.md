@@ -8,7 +8,9 @@ Von der Klasse Activity wird meist in die MainActivity geerbt, um folgende Stand
 * (protected void onPause();)
 * protected void onStop();
 * protected void onDestroy();
+
 ## Die Methoden im Einzelnen
+
 ### onCreate()
 Startet, sobald die App erzeugt wird. Vor allem für die Erzeugung des Standard Set-Ups (GUI, Listen etc.) genutzt. Auf OnCreate() folgt immer onStart()
 
